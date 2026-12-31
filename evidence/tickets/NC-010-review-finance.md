@@ -1,0 +1,34 @@
+# NC-010 access review AR-Finance-Q
+
+Date: 1 Sep 2026
+Requester: Norte Club finance
+Requested action: start one access review on GRP-Finance
+Verification: Reviewer is admin only.
+
+## Decision
+
+Resource review on GRP-Finance. Scope All users, not guests. Reviewer selected user admin. One time. 3 days. Auto apply off. If no response: No change. Empty membership is allowed.
+
+Review lives on the Access reviews blade, not the Access reviews tab inside AP-Ops-Access.
+
+## After
+
+- AR-Finance-Q created 1 Sep 2026
+- Group GRP-Finance
+- Scope Everyone
+- Recurrence One time
+- Period 9/1/2026 - 9/4/2026
+- Selected reviewers: Selected users (admin)
+- Users in review: 0
+- Status Not started until the window opens
+- Auto apply not used
+
+![Access review](../screenshots/60-access-review-start.png)
+
+## Rollback
+
+Stop or Delete AR-Finance-Q. Do not Apply. Do not change GRP-Finance members from this ticket.
+
+Graph export: [access reviews](../graph-exports/20260901-access-reviews.json), from `Export-PimGov.ps1`.
+
+Blades: Identity Governance > Access reviews > AR-Finance-Q. Not Access packages > AP-Ops-Access > Access reviews.
