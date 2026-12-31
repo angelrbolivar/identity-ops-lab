@@ -4,6 +4,8 @@ I built and ran a Microsoft Entra ID tenant for Norte Club, a fictional gym comp
 
 **This is a lab.** I don't administer Entra at work. It was built in August and September 2026 on an Entra ID P2 trial.
 
+**How I used AI.** I built and configured this Entra tenant myself, using Grok as a study guide for the steps. I managed the test accounts and their MFA. Claude helped edit the documentation and rewrote the offboarding script.
+
 ## Start here
 
 | What it shows | Evidence |
